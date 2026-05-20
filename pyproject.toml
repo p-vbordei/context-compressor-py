@@ -1,5 +1,5 @@
 [project]
-name = "context-compressor"
+name = "kindred-context-compressor"
 version = "1.0.0"
 description = "Context budget manager and conversation compressor for AI agents"
 readme = "README.md"
